@@ -8,4 +8,7 @@ Tematem projektu jest zaimplementowanie operacji CRUD na bazie danych northwind 
 
 ## Działania podjęte w celu zrealizowania tematu
 * [Stworzenie bazy danych](https://github.com/kostekman/BazyDanychPostreSQLHibernate/wiki/Stworzenie-bazy-danych.)
-
+* [Stworzenie projektu](https://github.com/kostekman/BazyDanychPostreSQLHibernate/wiki/Stworzenie-projektu.)
+* [Konfiguracja Hibernate](https://github.com/kostekman/BazyDanychPostreSQLHibernate/wiki/Konfiguracja-Hibernate.)
+* [Wygenerowanie modelu na podstawie schematu bazy danych.](https://github.com/kostekman/BazyDanychPostreSQLHibernate/wiki/Wygenerowanie-modelu-na-podstawie-schematu-bazy-danych.)
+* [Implementacja podstawowych operacji.](https://github.com/kostekman/BazyDanychPostreSQLHibernate/wiki/Implementacja-podstawowych-operacji.)
