@@ -1,9 +1,9 @@
 W pliku hibernate.cfg xml uzupełniamy properties które posłużą do dostępu do naszej bazy danych:
-`<property name="connection.username">bazydanych</property>`
-`<property name="connection.password">bazydanych</property>`
-`<property name="connection.driver_class">org.postgresql.Driver</property>`
-`<property name="connection.url">jdbc:postgresql://localhost:5432/northwind</property>`
-`<property name="dialect">org.hibernate.dialect.PostgreSQL9Dialect</property>`
+    `<property name="connection.username">bazydanych</property>
+    <property name="connection.password">bazydanych</property>
+    <property name="connection.driver_class">org.postgresql.Driver</property>
+    <property name="connection.url">jdbc:postgresql://localhost:5432/northwind</property>
+    <property name="dialect">org.hibernate.dialect.PostgreSQL9Dialect</property>`
 
 Aby przy uruchomieniu programu baza danych nie tworzyła się od nowa ustawiamy
 `<property name="hbm2ddl.auto">update</property>`
