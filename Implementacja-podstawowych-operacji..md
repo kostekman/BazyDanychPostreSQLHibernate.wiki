@@ -1,1 +1,3 @@
-TODO
+Tworzymy pakiet controller w którym znajdzie się logika zarządzająca operacjami na bazie danych.
+
+Znajdują się w nim interfejsy EmployeeController oraz OrderController, klasy je implementujące odpowiednio HibernateEmployeeController oraz HibernateOrderController a także abstrakcyjna klasa HibernateController implementująca operacje dodawania oraz usuwania danych z bazy danych, rozszerzana przez powyższe kontrolery.
