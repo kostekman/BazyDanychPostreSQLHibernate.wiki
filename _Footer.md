@@ -1,0 +1,1 @@
+[Strona główna](https://github.com/kostekman/BazyDanychPostreSQLHibernate/wiki/Raport)
