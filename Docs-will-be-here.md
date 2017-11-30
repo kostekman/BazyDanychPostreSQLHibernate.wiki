@@ -1,1 +1,0 @@
-TODO: send comment with pass for postgres user
