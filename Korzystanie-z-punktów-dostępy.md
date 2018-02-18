@@ -7,33 +7,33 @@ Lista wszystkich punktów dostępu:
 
 Szablon zapytań do punktów dostępu: 
 Create Orders 
-{
-"orderInfo":{
-  "orderDate": "1996-07-04",
-  "requiredDate": "1996-08-01",
-  "shippedDate": "1996-07-16",
-  "freight": 32,
-  "shipName": "Vins et alcools Chevalier",
-  "shipAddress": "59 rue de l'Abbaye",
-  "shipCity": "Reims",
-  "shipRegion": null,
-  "shipPostalCode": "51100",
-  "shipCountry": "France"
-},
-  "orderDetails": [
-  {
-    "productId":1,
-    "quantity":1,
-"unitPrice":20,
-    "discount":0
-  },  //opcjonalne
-  {
-    "productId":2,
-    "quantity":3,
-"unitPrice":30,
-    "discount":0
-  }] //opcjonalne 
-}
+`{`
+`"orderInfo":{`
+  `"orderDate": "1996-07-04",`
+  `"requiredDate": "1996-08-01",`
+  `"shippedDate": "1996-07-16",`
+  `"freight": 32,`
+  `"shipName": "Vins et alcools Chevalier",`
+  `"shipAddress": "59 rue de l'Abbaye",`
+  `"shipCity": "Reims",`
+  `"shipRegion": null,`
+  `"shipPostalCode": "51100",`
+  `"shipCountry": "France"`
+`},`
+  `"orderDetails": [`
+  `{`
+    `"productId":1,`
+    `"quantity":1,`
+`"unitPrice":20,`
+    `"discount":0`
+  `},  //opcjonalne`
+  `{`
+    `"productId":2,`
+    `"quantity":3,`
+`"unitPrice":30,`
+    `"discount":0`
+  `}] //opcjonalne `
+`}`
 
 Read Orders 
 {
