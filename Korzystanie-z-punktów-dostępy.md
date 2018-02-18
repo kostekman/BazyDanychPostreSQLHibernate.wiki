@@ -8,7 +8,7 @@ Lista wszystkich punktów dostępu:
 Szablon zapytań do punktów dostępu: 
 Create Orders 
 `{`
-`"orderInfo":{`
+  "orderInfo":{`
   `"orderDate": "1996-07-04",`
   `"requiredDate": "1996-08-01",`
   `"shippedDate": "1996-07-16",`
