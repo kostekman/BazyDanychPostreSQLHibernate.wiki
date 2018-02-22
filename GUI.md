@@ -31,10 +31,10 @@ Dostępny jest również podgląd szczegółów zamówienia.
 ![](https://github.com/kostekman/BazyDanychPostreSQLHibernate/blob/front1/wiki/gui10.png)
 
 Każde zamówienie możemy usunąć. 
-![](https://github.com/kostekman/BazyDanychPostreSQLHibernate/blob/front1/wiki/gui10.png)
+![](https://github.com/kostekman/BazyDanychPostreSQLHibernate/blob/front1/wiki/gui11.png)
 
 Następnie gdy wyszukamy usunięte zamówienie zobaczymy: 
-![](https://github.com/kostekman/BazyDanychPostreSQLHibernate/blob/front1/wiki/gui10.png)
+![](https://github.com/kostekman/BazyDanychPostreSQLHibernate/blob/front1/wiki/gui12.png)
 
 
 
